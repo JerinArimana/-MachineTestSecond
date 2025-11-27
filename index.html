@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./scss/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar navbar-expand-lg navbar-light header__navWrapper">
+        <div class="container custom-container">
+          <a class="navbar-brand header__brand" href="#">
+            <img src="./img/Logo.png" alt="site header logo" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            href="#offcanvasExample"
+            role="button"
+            aria-controls="offcanvasExample"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 header__menu">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Hosting Plans</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+            </ul>
+            <div
+              class="actionBtn"
+              role="navigation"
+              aria-label="Header actions"
+            >
+              <a
+                href="#get-started"
+                class="actionBtn__btn btnCommon"
+                role="button"
+                aria-label="Get started with our service"
+              >
+                Get Started
+                <span aria-hidden="true">→</span>
+              </a>
+
+              <!-- Contact Button -->
+              <button
+                class="actionBtn__btn orange"
+                type="button"
+                aria-label="Contact us"
+              >
+                Contact
+              </button>
+
+              <!-- Menu Icon Button -->
+              <button
+                class="actionBtn__btn orange iconTogle"
+                type="button"
+                aria-label="Open navigation menu"
+              >
+                <!-- Hamburger Icon SVG -->
+                <img src="./img/hamburger-menu.png" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div
+        class="offcanvas offcanvas-start"
+        tabindex="-1"
+        id="offcanvasExample"
+        aria-labelledby="offcanvasExampleLabel"
+      >
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
+          <button
+            type="button"
+            class="btn-close text-reset"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 header__menu">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Hosting Plans</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+            </ul>
+            <div
+              class="actionBtn"
+              role="navigation"
+              aria-label="Header actions"
+            >
+              <a
+                href="#get-started"
+                class="actionBtn__btn btnCommon"
+                role="button"
+                aria-label="Get started with our service"
+              >
+                Get Started
+                <span aria-hidden="true">→</span>
+              </a>
+
+              <!-- Contact Button -->
+              <button
+                class="actionBtn__btn orange"
+                type="button"
+                aria-label="Contact us"
+              >
+                Contact
+              </button>
+
+              <!-- Menu Icon Button -->
+              <button
+                class="actionBtn__btn orange iconTogle"
+                type="button"
+                aria-label="Open navigation menu"
+              >
+                <!-- Hamburger Icon SVG -->
+                <img src="./img/hamburger-menu.png" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero__heroWrapper">
+            <div class="hero__content">
+              <h1><span>Hosting</span> That Fuels Your Success</h1>
+              <p>
+                From reliable uptime to expert support, MindBees makes hosting
+                simple.
+              </p>
+              <div class="btn_hver">
+                <div class="section_btn">
+                  <button>Start Hosting Today</button>
+                  <button class="section_btn__iconBtn">
+                    <img
+                      src="./img/arrow-right-short.svg"
+                      alt="arrow right short"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="hero__secImg">
+              <img src="./img/Contact-banner_img.png" alt="banner image" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="features">
+        <div class="container">
+          <div class="features__featuresGrid">
+            <div class="features__contentWrapper">
+              <div class="features__content">
+                <label>[ Key Features & Benefits ]</label>
+                <h2>
+                  Everything you need to succeed online, powered by cutting-edge
+                  technology
+                </h2>
+                <p>
+                  At MindBees Hosting, we combine speed, security, and
+                  simplicity to give your website the strong foundation it needs
+                  to perform, stay protected, and grow without limits.
+                </p>
+              </div>
+              <div class="features__update">
+                <ul>
+                  <li>
+                    99.9%
+                    <label>Uptime</label>
+                  </li>
+                  <li>
+                    24/7
+                    <label>Support</label>
+                  </li>
+                  <li>
+                    50K+
+                    <label>Websites</label>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="features__benefitGrid">
+              <div class="features__benefitCard ">
+                <figure class="features__icon">
+                  <img src="./img/b1.png" alt="Lightning Speed" />
+                </figure>
+
+                <h3>Lightning Speed</h3>
+                <p>Optimized servers for faster load times.</p>
+              </div>
+              <div class="features__benefitCard clr-white">
+                <figure class="features__icon">
+                  <img src="./img/b1.png" alt="Lightning Speed" />
+                </figure>
+                <h3>Lightning Speed</h3>
+                <p>Optimized servers for faster load times.</p>
+              </div>
+              <div class="features__benefitCard clr-white">
+                <figure class="features__icon">
+                  <img src="./img/b1.png" alt="Lightning Speed" />
+                </figure>
+                <h3>Lightning Speed</h3>
+                <p>Optimized servers for faster load times.</p>
+              </div>
+              <div class="features__benefitCard">
+                <figure class="features__icon">
+                  <img src="./img/b1.png" alt="Lightning Speed" />
+                </figure>
+                <h3>Lightning Speed</h3>
+                <p>Optimized servers for faster load times.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="about">
+        <div class="container">
+          <div class="about__wrapper">
+            <div class="sec-header">
+              <p>[ About Us ]</p>
+              <h2>The Smarter Choice for Your Website</h2>
+            </div>
+            <div class="about__content">
+              <p>
+                MindBees Hosting delivers speed, security, and support you can
+                count on — so your website runs smoothly and your business keeps
+                growing.
+              </p>
+              <div class="btn_hver">
+                <div class="section_btn">
+                  <button>Talk to us</button>
+                  <button class="section_btn__iconBtn">
+                    <img
+                      src="./img/arrow-right-short.svg"
+                      alt="arrow right short"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <aside class="about__articleContent">
+              <p>
+                Hosting solutions trusted by the owners of
+                <span>10,000+ domains.</span>
+              </p>
+            </aside>
+          </div>
+          <div class="about__articleSec">
+            <article class="about__article-card">
+              <figure class="card-icon">
+                <img src="./img/ab1.png" alt="Web Hosting" />
+              </figure>
+              <h4>Web Hosting</h4>
+              <p>
+                Grow online with fast and secure hosting for small and medium
+                sites and businesses.
+              </p>
+            </article>
+            <article class="about__article-card">
+              <figure class="card-icon">
+                <img src="./img/ab2.png" alt="Web Hosting" />
+              </figure>
+              <h4>WordPress Hosting</h4>
+              <p>
+                Start, transfer, and manage WordPress sites more easily and with
+                more freedom.
+              </p>
+            </article>
+            <article class="about__article-card">
+              <figure class="card-icon">
+                <img src="./img/ab3.png" alt="Web Hosting" />
+              </figure>
+              <h4>Website Builder</h4>
+              <p>
+                Create a beautiful website quickly and easily with our
+                AI-powered SiteGround Website Builder.
+              </p>
+            </article>
+            <article class="about__article-card">
+              <figure class="card-icon">
+                <img src="./img/ab4.png" alt="Web Hosting" />
+              </figure>
+              <h4>Cloud Hosting</h4>
+              <p>
+                Scale your business with cloud hosting built for performance,
+                uptime, and flexibility.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="plans">
+        <div class="container">
+          <div class="plans__header">
+            <div class="sec-header">
+              <p>[ Hosting Plans ]</p>
+              <h2>Plans Built for Every Stage</h2>
+            </div>
+
+            <form class="">
+              <div class="toggle-container">
+                <label
+                  for="hostingSwitch"
+                  class="toggle-label active"
+                  id="sharedLabel"
+                >
+                  Shared Hosting
+                </label>
+
+                <div class="switch-wrapper">
+                  <input
+                    type="checkbox"
+                    id="hostingSwitch"
+                    class="switch-input"
+                    role="switch"
+                    aria-checked="false"
+                    aria-labelledby="sharedLabel wordpressLabel"
+                  />
+                  <label for="hostingSwitch" class="switch-slider"></label>
+                </div>
+
+                <label
+                  for="hostingSwitch"
+                  class="toggle-label inactive"
+                  id="wordpressLabel"
+                >
+                  WordPress Hosting
+                </label>
+              </div>
+            </form>
+          </div>
+          <div class="plans__cards">
+            <aside class="plans__card">
+              <button class="plans__badge">For Beginners</button>
+              <button class="plans__info">Basic Plan</button>
+              <div class="plans__price">
+                <h5><span>$</span> 3.99</h5>
+                <span class="months">/month</span>
+              </div>
+              <p>30 days free trial</p>
+              <div class="plan-order">
+                <img src="./img/plan1.png" alt="arrow right" />
+              </div>
+              <button class="plan-select">
+                Get Started
+                <span>
+                  <img src="./img/arrow-left_white.png" alt="arrow right" />
+                </span>
+              </button>
+              <p>Everything you need to get started</p>
+              <div class="plans__descrip">
+                <ul>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    1 Website
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    10 GB SSD Storage
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    Free SSL
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    Email Support
+                  </li>
+                </ul>
+              </div>
+            </aside>
+            <aside class="plans__card">
+              <button class="plans__badge">For Beginners</button>
+              <button class="plans__info">Basic Plan</button>
+              <div class="plans__price">
+                <h5><span>$</span> 3.99</h5>
+                <span class="months">/month</span>
+              </div>
+              <p>30 days free trial</p>
+              <div class="plan-order">
+                <img src="./img/plan1.png" alt="arrow right" />
+              </div>
+              <button class="plan-select">
+                Get Started
+                <span>
+                  <img src="./img/arrow-left_white.png" alt="arrow right" />
+                </span>
+              </button>
+              <p>Everything you need to get started</p>
+              <div class="plans__descrip">
+                <ul>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    1 Website
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    10 GB SSD Storage
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    Free SSL
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    Email Support
+                  </li>
+                </ul>
+              </div>
+            </aside>
+            <aside class="plans__card">
+              <button class="plans__badge">For Beginners</button>
+              <button class="plans__info">Basic Plan</button>
+              <div class="plans__price">
+                <h5><span>$</span> 3.99</h5>
+                <span class="months">/month</span>
+              </div>
+              <p>30 days free trial</p>
+              <div class="plan-order">
+                <img src="./img/plan1.png" alt="arrow right" />
+              </div>
+              <button class="plan-select">
+                Get Started
+                <span>
+                  <img src="./img/arrow-left_white.png" alt="arrow right" />
+                </span>
+              </button>
+              <p>Everything you need to get started</p>
+              <div class="plans__descrip">
+                <ul>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    1 Website
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    10 GB SSD Storage
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    Free SSL
+                  </li>
+                  <li>
+                    <div class="content-list-icon">
+                      <img
+                        src="./img/price-plan-sortIcon.png"
+                        alt="price plan sortIcon"
+                      />
+                    </div>
+                    Email Support
+                  </li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+          <p class="plans__description">
+            All plans include free SSL, daily backups, and 24/7 support.
+            <span>Need custom solution?</span> Contact Us
+          </p>
+        </div>
+      </section>
+      <section class="whychoose">
+        <div class="container">
+          <div class="whychoose__whychooseWrapper">
+            <div class="whychoose__left">
+              <div class="image-box">
+                <img
+                  src="./img/whychoose_modal_bg.png"
+                  alt="Person holding laptop"
+                  class="person-bg"
+                />
+                <img
+                  src="./img/whychoose_modal.png"
+                  alt="Person holding laptop"
+                  class="person"
+                />
+
+                <div class="btn_hver">
+                  <div class="section_btn">
+                    <button>Talk to us</button>
+                    <button class="section_btn__iconBtn">
+                      <img
+                        src="./img/arrow-right-short.svg"
+                        alt="arrow right short"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="whychoose__right">
+              <div class="content">
+                <div class="sec-header">
+                  <p>[ Why Choose Us ]</p>
+                  <h2>
+                    We're not just another hosting provider. We're your partner
+                    in digital success.
+                  </h2>
+                </div>
+                <div class="feature-box">
+                  <div class="item">
+                    <h3>99.9%</h3>
+                    <p>Uptime</p>
+                  </div>
+
+                  <div class="item outline">
+                    <h3>Free</h3>
+                    <p>Migration Assistance</p>
+                  </div>
+                </div>
+
+                <div class="trusted-box">
+                  <h3>Trusted by</h3>
+                  <p>Businesses & Entrepreneurs</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="testimonials">
+        <div class="container">
+          <div class="testimonials__testimonialsWrapper">
+            <div class="sec-header">
+              <p>[ Testimonials ]</p>
+              <h2>What Our Customers Say</h2>
+            </div>
+            <div class="testimonials_swiperSlider">
+              <swiper-container
+                class="mySwiper"
+                navigation="true"
+                autoplay-delay="2500"
+                autoplay-disable-on-interaction="false"
+              >
+                <swiper-slide>
+                  <div class="testimonials__slider">
+                    <div class="testimonials__content_wraper">
+                      <div class="quts">
+                        <img src="./img/quote.png" class="quote image" />
+                      </div>
+                      <div class="testimonials__content">
+                        <p>
+                          MindBees made launching my site stress-free. Amazing
+                          support! The migration was seamless and the
+                          performance improvement was immediately noticeable.
+                        </p>
+                        <div class="testimonials__userInfo">
+                          <div class="photo">
+                            <img
+                              src="./img/userPhoto.png"
+                              class="quote image"
+                            />
+                          </div>
+                          <div class="testimonials__userProfile">
+                            <h4>Sarah K.</h4>
+                            <p>E-commerce Owner</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </swiper-slide>
+                <swiper-slide>
+                  <div class="testimonials__slider">
+                    <div class="testimonials__content_wraper">
+                      <div class="quts">
+                        <img src="./img/quote.png" class="quote image" />
+                      </div>
+                      <div class="testimonials__content">
+                        <p>
+                          MindBees made launching my site stress-free. Amazing
+                          support! The migration was seamless and the
+                          performance improvement was immediately noticeable.
+                        </p>
+                        <div class="testimonials__userInfo">
+                          <div class="photo">
+                            <img
+                              src="./img/userPhoto.png"
+                              class="quote image"
+                            />
+                          </div>
+                          <div class="testimonials__userProfile">
+                            <h4>Sarah K.</h4>
+                            <p>E-commerce Owner</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </swiper-slide>
+                <swiper-slide>
+                  <div class="testimonials__slider">
+                    <div class="testimonials__content_wraper">
+                      <div class="quts">
+                        <img src="./img/quote.png" class="quote image" />
+                      </div>
+                      <div class="testimonials__content">
+                        <p>
+                          MindBees made launching my site stress-free. Amazing
+                          support! The migration was seamless and the
+                          performance improvement was immediately noticeable.
+                        </p>
+                        <div class="testimonials__userInfo">
+                          <div class="photo">
+                            <img
+                              src="./img/userPhoto.png"
+                              class="quote image"
+                            />
+                          </div>
+                          <div class="testimonials__userProfile">
+                            <h4>Sarah K.</h4>
+                            <p>E-commerce Owner</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </swiper-slide>
+                <swiper-slide>
+                  <div class="testimonials__slider">
+                    <div class="testimonials__content_wraper">
+                      <div class="quts">
+                        <img src="./img/quote.png" class="quote image" />
+                      </div>
+                      <div class="testimonials__content">
+                        <p>
+                          MindBees made launching my site stress-free. Amazing
+                          support! The migration was seamless and the
+                          performance improvement was immediately noticeable.
+                        </p>
+                        <div class="testimonials__userInfo">
+                          <div class="photo">
+                            <img
+                              src="./img/userPhoto.png"
+                              class="quote image"
+                            />
+                          </div>
+                          <div class="testimonials__userProfile">
+                            <h4>Sarah K.</h4>
+                            <p>E-commerce Owner</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </swiper-slide>
+                <swiper-slide>
+                  <div class="testimonials__slider">
+                    <div class="testimonials__content_wraper">
+                      <div class="quts">
+                        <img src="./img/quote.png" class="quote image" />
+                      </div>
+                      <div class="testimonials__content">
+                        <p>
+                          MindBees made launching my site stress-free. Amazing
+                          support! The migration was seamless and the
+                          performance improvement was immediately noticeable.
+                        </p>
+                        <div class="testimonials__userInfo">
+                          <div class="photo">
+                            <img
+                              src="./img/userPhoto.png"
+                              class="quote image"
+                            />
+                          </div>
+                          <div class="testimonials__userProfile">
+                            <h4>Sarah K.</h4>
+                            <p>E-commerce Owner</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </swiper-slide>
+              </swiper-container>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__main">
+          <div class="footer__cta">
+            <h2>Ready To Take Your Website Live?</h2>
+            <form class="footer__form">
+              <input
+                type="email"
+                class="footer__input"
+                placeholder="Enter your email"
+                required
+              />
+              <button type="submit" class="footer__button">Get Started</button>
+            </form>
+            <p class="footer__description">
+              Subscribe for hosting tips, updates, and exclusive offers.
+            </p>
+          </div>
+
+          <div class="footer__menuSec">
+            <div class="footer__section">
+              <h3>Quick Links</h3>
+              <ul class="footer__links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#hosting">Hosting Plans</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__section">
+              <h3>Contact Us</h3>
+              <div class="footer__contact-item">
+                <a
+                  href="mailto:info@mindhost.com"
+                  style="color: #cccccc; text-decoration: none"
+                >
+                  info@mindhost.com
+                </a>
+              </div>
+              <div class="footer__contact-item">
+                <a
+                  href="tel:+919656056789"
+                  style="color: #cccccc; text-decoration: none"
+                >
+                  +91-9656 056 789
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__copyright">
+            © MindHost 2025. All rights reserved |
+            <a href="#privacy">Privacy Policy</a>
+          </div>
+          <div class="footer__social">
+            <a href="#facebook">Facebook</a>
+            <a href="#instagram">Instagram</a>
+            <a href="#linkedin">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>

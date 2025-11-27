@@ -1,0 +1,55 @@
+@use "../util/" as u;
+
+.custom-container {
+  max-width: 1420px;
+  width: 100%;
+  margin: 0 auto;
+}
+.header {
+  &__navWrapper {
+    padding: u.rem(17) u.rem(0);
+  }
+  &__brand {
+    margin-right: u.rem(100);
+  }
+  &__menu {
+    background-color: var(--color-white-bg);
+    @include u.borderRadious(1, var(--color-white-bg), 30);
+    gap: u.rem(32);
+    .nav-link {
+      color: var(--color-text);
+      font-size: u.rem(16);
+    }
+  }
+  .actionBtn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    @include u.breakpoint-down(medium) {
+      flex-direction: column;
+      align-items: self-start;
+    }
+    &__btn {
+      border-radius: u.rem(50);
+      padding: u.rem(10) u.rem(24);
+      font-size: u.rem(16);
+      border: unset;
+    }
+    .btnCommon {
+      background-color: var(--color-white-bg);
+      color: var(--color-text);
+      box-shadow: 0 u.rem(4) u.rem(10) rgba(0, 0, 0, 0.05);
+    }
+    .orange {
+      background-color: var(--color-highlight);
+      color: var(--color-white-bg);
+    }
+    .iconTogle {
+      border-radius: 100%;
+      width: u.rem(44);
+      height: u.rem(44);
+      @include u.flexprob(flex, column, flex-start, center);
+      padding: u.rem(10);
+    }
+  }
+}
